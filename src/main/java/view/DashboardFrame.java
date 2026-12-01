@@ -107,6 +107,7 @@ public class DashboardFrame extends javax.swing.JFrame {
         menuKeluar = new javax.swing.JMenu();
         miLogout = new javax.swing.JMenuItem();
         miTutup = new javax.swing.JMenuItem();
+        miProfilSaya = new javax.swing.JMenuItem();
 
         popupDashboard.setComponentPopupMenu(popupDashboard);
 
@@ -253,6 +254,14 @@ public class DashboardFrame extends javax.swing.JFrame {
         });
         menuKeluar.add(miTutup);
 
+        miProfilSaya.setText("Profil");
+        miProfilSaya.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                miProfilSayaActionPerformed(evt);
+            }
+        });
+        menuKeluar.add(miProfilSaya);
+
         jMenuBar1.add(menuKeluar);
 
         setJMenuBar(jMenuBar1);
@@ -327,6 +336,10 @@ public class DashboardFrame extends javax.swing.JFrame {
         "SIKURSUS Desktop\nProject PBO Program Studi Informatika");
     }//GEN-LAST:event_miTentangActionPerformed
 
+    private void miProfilSayaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miProfilSayaActionPerformed
+        WindowManager.open(ProfileFrame.class, ProfileFrame::new);
+    }//GEN-LAST:event_miProfilSayaActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -382,6 +395,7 @@ public class DashboardFrame extends javax.swing.JFrame {
     private javax.swing.JMenuItem miPembayaran;
     private javax.swing.JMenuItem miPendaftaran;
     private javax.swing.JMenuItem miPeserta;
+    private javax.swing.JMenuItem miProfilSaya;
     private javax.swing.JMenuItem miTentang;
     private javax.swing.JMenuItem miTutup;
     private javax.swing.JPopupMenu popupDashboard;

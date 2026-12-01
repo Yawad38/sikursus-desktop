@@ -14,11 +14,11 @@ public class ReportService {
 
     // Laporan Master Peserta (Pertemuan 12)
     public static void tampilkanLaporanPeserta() {
-        try (Connection conn = Database.getConnection();
-             InputStream reportStream = ReportService.class.getResourceAsStream("/report/laporan_peserta.jasper")) {
+        try (Connection conn = Database.getConnection()) {
+            InputStream reportStream = ReportService.class.getResourceAsStream("/report/laporan_peserta.jasper");
             
             if (reportStream == null) {
-                JOptionPane.showMessageDialog(null, "File /report/laporan_peserta.jasper tidak ditemukan!");
+                JOptionPane.showMessageDialog(null, "File /report/laporan_peserta.jasper tidak ditemukan di src/main/resources!");
                 return;
             }
 
@@ -32,11 +32,11 @@ public class ReportService {
 
     // Laporan Pendaftaran Ber-Parameter (Pertemuan 13)
     public static void cetakPendaftaran(int idPendaftaran) {
-        try (Connection conn = Database.getConnection();
-             InputStream reportStream = ReportService.class.getResourceAsStream("/report/laporan_pendaftaran.jasper")) {
+        try (Connection conn = Database.getConnection()) {
+            InputStream reportStream = ReportService.class.getResourceAsStream("/report/laporan_pendaftaran.jasper");
             
             if (reportStream == null) {
-                JOptionPane.showMessageDialog(null, "File /report/laporan_pendaftaran.jasper tidak ditemukan!");
+                JOptionPane.showMessageDialog(null, "File /report/laporan_pendaftaran.jasper tidak ditemukan di src/main/resources!");
                 return;
             }
 
