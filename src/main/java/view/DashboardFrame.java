@@ -307,7 +307,8 @@ public class DashboardFrame extends javax.swing.JFrame {
     }//GEN-LAST:event_miPendaftaranActionPerformed
 
     private void miPembayaranActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miPembayaranActionPerformed
-        JOptionPane.showMessageDialog(this, "Modul Pembayaran sedang dikembangkan pada tahap project berikutnya.");
+        PembayaranView pembayaranView = new PembayaranView();
+    pembayaranView.setVisible(true);
     }//GEN-LAST:event_miPembayaranActionPerformed
 
     private void miLaporanPesertaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_miLaporanPesertaActionPerformed
